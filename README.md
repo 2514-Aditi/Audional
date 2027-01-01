@@ -29,7 +29,6 @@ Audional is an AI-powered web application that analyzes English pronunciation fr
 **AI**
 - WhisperX
 - PyTorch
-- Transformers
   
 ---
 
